@@ -1,1 +1,1 @@
-# Hardware2..2
+# Hardware2.2
